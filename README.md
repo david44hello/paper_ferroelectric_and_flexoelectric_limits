@@ -15,11 +15,26 @@ A strain gradient polarizes every insulating solid. The classical formula for th
 - `paper/ferroelectric_and_flexoelectric_limits_v1.pdf`: the paper (v1, 51 pages).
 - `paper/ferroelectric_and_flexoelectric_limits_v1.tex`: its LaTeX source.
 - `paper/fig5_flexo_mindlin_lifshitz.pdf, paper/fig1_depol_vortex_slab.pdf, paper/fig2_nc_phase_and_ceiling.pdf, paper/fig3_switching_landauer_afe.pdf, paper/fig4_skyrmion_virial.pdf`: the figures.
+- `lean/`: Lean 4 partial formalization (24 files; see [`lean/README.md`](lean/README.md) and [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md)).
+- `LICENSE`: repository license (All rights reserved).
 - `SHA256SUMS`: checksums of the files.
+
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_ferroelectric_and_flexoelectric_limits/tree/main/lean
+
+**Partial formalization.** Lean 4 proves parts of all five theorems in version 1. None of the five is fully formalized. For Theorem 5, `lake comparator` matched 10 proofs to the statements in `lean/RegistryChallenge.lean`. Seven are direct, including the plate calculation at fixed bending strain and gradient. Three coupling bounds assume that the energy minima or load maxima are attained in an abstract model. The full boundary conditions and mechanical equilibrium of the plate remain outside Lean.
+
+The library contains 39 further statements outside this comparison, 22 direct and 17 conditional. Some results assume steps of this paper's own proof, including reductions from continuum fields to scalar estimates. Lean 4 checked all 49 declarations. `nanoda 0.4.32` rechecked the 10 compared proofs. Only Lean’s three standard axioms are used. No computer checks are assumed. See [the Lean README](lean/README.md) and [the guide](lean/WHAT_TO_READ.md) for the assumptions and omissions.
+
+Theorem numbers as in version 1 of the paper.
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_ferroelectric_and_flexoelectric_limits/
 
 ## License
 
 - The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 formalization (`lean/`): Copyright (C) Dave Goel 2026–now. All rights reserved. See [`LICENSE`](LICENSE) and [`lean/LICENSE`](lean/LICENSE).
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
@@ -27,6 +42,7 @@ A strain gradient polarizes every insulating solid. The classical formula for th
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
 - **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-28 16:05:32 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #982033** (`2026-12-28 17:07:06 UTC`)
+- **`lean_v1`** — [`timestamps/lean_v1/TIMESTAMP_PROOF.md`](timestamps/lean_v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/lean_v1/SHA256SUMS.txt`](timestamps/lean_v1/SHA256SUMS.txt) (24 files under `lean/`) | RFC 3161 (DigiCert): `2026-12-29 02:35:02 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 

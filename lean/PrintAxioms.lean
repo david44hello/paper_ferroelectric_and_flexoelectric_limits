@@ -1,0 +1,70 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+public import FerroelectricLimits
+
+-- Compared Theorem 5 declarations (mirrored in RegistryChallenge.lean)
+#print axioms FerroelectricLimits.theorem5a_uniform_equiv
+#print axioms FerroelectricLimits.theorem5a_pointwise_bounds
+#print axioms FerroelectricLimits.theorem5b_displacement_mult
+#print axioms FerroelectricLimits.theorem5b_displacement_keff
+#print axioms FerroelectricLimits.theorem5b_load_keff
+#print axioms FerroelectricLimits.theorem5b_composite_Skappa
+#print axioms FerroelectricLimits.theorem5c_plate_variational
+#print axioms FerroelectricLimits.theorem5c_saturation_iff
+#print axioms FerroelectricLimits.theorem5d_ii_compatibility_le
+#print axioms FerroelectricLimits.theorem5d_ii_cubic_m3m_gap
+
+-- Additional library Theorem 5 declarations
+#print axioms FerroelectricLimits.kappaSq_eq_max_eigenvalue
+#print axioms FerroelectricLimits.theorem5a_pointwise_equiv
+#print axioms FerroelectricLimits.theorem5a_isotropic_kappaDSq
+#print axioms FerroelectricLimits.theorem5c_plate_limit
+#print axioms FerroelectricLimits.theorem5d_i_lifshitz_coercivity
+#print axioms FerroelectricLimits.theorem5d_ii_gamma4_criterion
+#print axioms FerroelectricLimits.theorem5d_iii_spinodal
+
+-- Library Theorem 1 declarations
+#print axioms FerroelectricLimits.exists_unique_beta11
+#print axioms FerroelectricLimits.modSphericalBesselK1_logDeriv
+#print axioms FerroelectricLimits.theorem1a_ball_eigenvalue
+#print axioms FerroelectricLimits.theorem1a_unique_crossover_radius
+#print axioms FerroelectricLimits.theorem1a_skew_cross_product
+#print axioms FerroelectricLimits.theorem1b_lipschitz_lower_bound
+#print axioms FerroelectricLimits.theorem1b_ellipsoid_lower_bound
+#print axioms FerroelectricLimits.theorem1c_slab_root_and_euler
+#print axioms FerroelectricLimits.theorem1c_slab_slope_and_undercut_gin0
+#print axioms FerroelectricLimits.theorem1c_finite_gin_neumann_bvp
+
+-- Library Theorem 2 declarations
+#print axioms FerroelectricLimits.theorem2a_bilayer_root_and_euler
+#print axioms FerroelectricLimits.theorem2a_tFlow_lower_bound
+#print axioms FerroelectricLimits.theorem2a_universal_etaBCrit
+#print axioms FerroelectricLimits.theorem2a_bilayer_slope_and_tFstar_undercut
+#print axioms FerroelectricLimits.theorem2a_unique_tDmin_and_cap
+#print axioms FerroelectricLimits.theorem2b_legendre_capacitance
+#print axioms FerroelectricLimits.theorem2b_voigt_clamped_excess
+#print axioms FerroelectricLimits.theorem2b_sine_ramp_kittel_and_flat_band
+
+-- Library Theorem 3 declarations
+#print axioms FerroelectricLimits.theorem3a_fourier_bv_interp_and_Etot
+#print axioms FerroelectricLimits.bulk_level_crossing_barrier_sharp
+#print axioms FerroelectricLimits.bulk_level_crossing_barrier
+#print axioms FerroelectricLimits.theorem3b_thin_film_interp
+#print axioms FerroelectricLimits.thin_film_level_crossing_barrier
+#print axioms FerroelectricLimits.theorem3c_i_afe_protection
+#print axioms FerroelectricLimits.theorem3c_ii_afe_clapeyron
+#print axioms FerroelectricLimits.theorem3c_ii_afe_shift_enclosure
+#print axioms FerroelectricLimits.theorem3c_iii_unloading_ceiling
+
+-- Library Theorem 4 declarations
+#print axioms FerroelectricLimits.theorem4a_i_bulk_nogo
+#print axioms FerroelectricLimits.theorem4a_ii_lateral_virial
+#print axioms FerroelectricLimits.theorem4a_iii_shorted_mode_virial
+#print axioms FerroelectricLimits.theorem4b_bubble_equilibrium_ceiling
+#print axioms FerroelectricLimits.theorem4c_variational_phase_bounds
+
+-- Compiled non-vacuous witnesses
+#print axioms FerroelectricLimits.Witness.witnessMat_kappaDSq
+#print axioms FerroelectricLimits.Witness.witnessFlexoBody_kappaMaxSq
+#print axioms FerroelectricLimits.Witness.witnessFlexoBody_stable

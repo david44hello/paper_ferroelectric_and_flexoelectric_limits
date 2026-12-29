@@ -1,0 +1,22 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "FerroelectricLimits.theorem5a_uniform_equiv",
+    "FerroelectricLimits.theorem5a_pointwise_bounds",
+    "FerroelectricLimits.theorem5b_displacement_mult",
+    "FerroelectricLimits.theorem5b_displacement_keff",
+    "FerroelectricLimits.theorem5b_load_keff",
+    "FerroelectricLimits.theorem5b_composite_Skappa",
+    "FerroelectricLimits.theorem5c_plate_variational",
+    "FerroelectricLimits.theorem5c_saturation_iff",
+    "FerroelectricLimits.theorem5d_ii_compatibility_le",
+    "FerroelectricLimits.theorem5d_ii_cubic_m3m_gap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
